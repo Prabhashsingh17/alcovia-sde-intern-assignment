@@ -1,0 +1,10 @@
+Command: .\venv\Scripts\python.exe -m pytest -v --tb=short
+Environment: Python 3.14.7, pytest 9.2.0
+Original test count: 30
+Backend and regression test count: 42
+Passed: 42
+Failed: 0
+Skipped: 0
+Warning: 1 dependency deprecation warning from Starlette TestClient (starlette.testclient.AnyIO portal)
+Original sample call contracts: verified by test_original_contracts
+Frontend: removed; no frontend routes or tests remain
